@@ -1,0 +1,47 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+apps/api/uploads/menu/*
+!apps/api/uploads/menu/.gitkeep
+# Environment and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+# Dependencies and generated output
+build/
+coverage/
+*.tsbuildinfo
+# Local databases and migration backups
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.sqlite3
+# Local review and migration reports
+/cafe-*-*.txt
+/settings-frontend-review.txt
+# Local uploaded menu files
+# Exclude timestamped working backups
+**/*backup*
+**/*.before-*
+# Exclude accidental command-output files
+/tsc
+/cafe-management@1.0.0
+
+# Local snapshots and temporary source copies
+*.supplier-tabs-*
+# Local database exports and migration utilities
+/cafe-postgres-schema.sql
+/install-cafe-data-migration*.sh
+/install-cafe-management-fix.sh
+/setup.sh
+/scripts/import-local-db.sh
+
+/docs/local-database.md
+/docs/database-schema-review.md
